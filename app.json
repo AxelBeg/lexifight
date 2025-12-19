@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "LexiFight",
+    "slug": "LexiFight",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "scheme": "lexifight",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.beginz.LexiFight"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-9919137332387976~3689804891",
+          "iosAppId": "ca-app-pub-9919137332387976~3689804891"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "82d8b994-ec95-4ada-9691-ad4d1e5272c9"
+      }
+    }
+  }
+}
